@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Database</title>
+</head>
+<body>
+    <h1>Data Siswa</h1>
+
+    <form id="formSiswa">
+        <input type="text" name="nama" id="nama" placeholder="Nama Siswa" required>
+        <input type="text" name="kelas" id="kelas" placeholder="Kelas" required>
+        <button type="submit">Tambah Siswa</button>        
+    </form>
+
+    <br>
+    <table border="1" cellpadding="10">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
